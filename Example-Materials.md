@@ -13,6 +13,8 @@ Minute Physics
 
 Guardian [Bitcoin](https://www.youtube.com/watch?v=s4g1XFU8Gto&feature=youtu.be&a)
 
+NBC News: [Phone Snooping](http://www.nbcnews.com/nightly-news/your-phone-snooping-you-n350511)
+
 Udacity  
 [Applied Crypto](https://www.udacity.com/course/cs387)
 
